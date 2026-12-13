@@ -2,41 +2,6 @@
   "username": "Eyad-Sharkawy",
   "days": [
     {
-      "date": "2025-12-07",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-08",
-      "level": 1,
-      "count": 8
-    },
-    {
-      "date": "2025-12-09",
-      "level": 1,
-      "count": 2
-    },
-    {
-      "date": "2025-12-10",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-11",
-      "level": 1,
-      "count": 5
-    },
-    {
-      "date": "2025-12-12",
-      "level": 1,
-      "count": 3
-    },
-    {
-      "date": "2025-12-13",
-      "level": 2,
-      "count": 17
-    },
-    {
       "date": "2025-12-14",
       "level": 0,
       "count": 0
@@ -1855,20 +1820,25 @@
       "date": "2026-12-12",
       "level": 0,
       "count": 0
+    },
+    {
+      "date": "2026-12-13",
+      "level": 0,
+      "count": 0
     }
   ],
   "stats": {
-    "total": 852,
+    "total": 817,
     "current_streak": 0,
     "longest_streak": 6,
     "best_day": {
       "date": "2026-08-31",
       "count": 38
     },
-    "active_days": 110,
+    "active_days": 105,
     "busiest_weekday": "Sunday",
     "monthly": {
-      "2025-12": 77,
+      "2025-12": 42,
       "2026-01": 27,
       "2026-02": 7,
       "2026-03": 101,
@@ -1883,8 +1853,8 @@
       "2026-12": 21
     },
     "range": [
-      "2025-12-07",
-      "2026-12-12"
+      "2025-12-14",
+      "2026-12-13"
     ]
   }
 }
